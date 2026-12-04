@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Portfolio of Iyrin Priyadharshni, AI/ML engineering student building LLM, RAG and agent applications.">
+<title>Iyrin Priyadharshni | AI/ML Engineer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="progress" id="progress"></div>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-in">
+    <a href="#home" class="logo">IyrinPd<span>.</span></a>
+    <button class="burger" id="burger" aria-label="Toggle menu" aria-expanded="false"><i></i><i></i></button>
+    <nav id="menu">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#contact" class="pill">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <canvas id="net" aria-hidden="true"></canvas>
+  <div class="wrap hero-in">
+    <p class="hello">Hi, I’m</p>
+    <h1>Iyrin Priyadharshni</h1>
+    <p class="role"><span id="typed"></span><b class="caret"></b></p>
+    <p class="lead">Final-year Computer Science student who builds practical, reliable AI applications.</p>
+    <div class="btns">
+      <a class="btn solid" href="#projects">See my work</a>
+      <a class="btn ghost" href="Iyrin_Priyadharshni_Resume.pdf" download>Download resume</a>
+    </div>
+    <div class="socials">
+      <a href="https://github.com/Iyrin-pd" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/iyrin-priyadharshni-5869b1290/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="mailto:Iyrinpriyadharshni.27csa@licet.ac.in">Email</a>
+    </div>
+  </div>
+  <a href="#about" class="scroll" aria-label="Scroll to About"><i></i></a>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <h2 class="reveal">About me</h2>
+    <div class="about">
+      <div class="reveal">
+        <p>I’m a final-year B.E. Computer Science and Engineering student specializing in AI and machine learning. I enjoy taking an idea from a notebook to something people can actually use, from document chatbots to research agents.</p>
+        <p>My work spans Python, Large Language Models, RAG, AI agents and deep learning with CNNs. I’m looking for an entry-level AI/ML Engineer role where I can build practical and reliable AI solutions.</p>
+      </div>
+      <div class="stats reveal">
+        <div><b data-count="8.2" data-dec="1">0</b><span>CGPA</span></div>
+        <div><b data-count="2">0</b><span>Internships</span></div>
+        <div><b data-count="4">0</b><span>AI projects shipped</span></div>
+        <div><b data-count="3">0</b><span>Hackathon builds</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <h2 class="reveal">Skills</h2>
+    <div class="grid skills">
+      <div class="card reveal"><h3>AI and ML</h3><div class="chips"><span>Machine Learning</span><span>Deep Learning</span><span>LLM</span><span>Prompt Engineering</span><span>RAG</span><span>MCP</span><span>Hugging Face Transformers</span><span>CNN</span><span>Agentic AI</span></div></div>
+      <div class="card reveal"><h3>Languages</h3><div class="chips"><span>Python</span><span>C</span><span>Java</span><span>HTML</span><span>CSS</span></div></div>
+      <div class="card reveal"><h3>Tools and platforms</h3><div class="chips"><span>VS Code</span><span>Git</span><span>GitHub</span><span>Google Colab</span><span>Groq API</span><span>Streamlit</span><span>FastAPI</span><span>Tavily API</span></div></div>
+      <div class="card reveal"><h3>Fundamentals</h3><div class="chips"><span>OOPS</span><span>DBMS</span><span>Data Structures and Algorithms</span><span>MySQL</span><span>MongoDB</span></div></div>
+      <div class="card reveal"><h3>Data and design</h3><div class="chips"><span>Pandas</span><span>NumPy</span><span>Figma</span><span>Canva</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <h2 class="reveal">Experience</h2>
+    <div class="timeline">
+      <article class="job reveal clickable" data-open="codework" tabindex="0" role="button" aria-haspopup="dialog">
+        <h3>AI Intern <small>CodeWork.ai, Chennai</small></h3>
+        <p>Built projects using machine learning, supervised learning for regression and classification, deep learning, CNN, LLMs, MCP, RAG with Pinecone and multimodal AI.</p>
+        <ul>
+          <li><b>AI News Curator:</b> an end-to-end system that fetches, ranks and summarizes stories, writes ready-to-post LinkedIn content with an LLM and delivers it by email.</li>
+          <li><b>Document Reader Agent (Folio):</b> a deployed multi-format document Q&amp;A chatbot using RAG (Pinecone, Groq LLM, vision-based OCR) with user authentication, per-user quotas, PII masking and image content scanning.</li>
+          <li><b>Market Research Agent:</b> plans searches, reads live web pages, extracts evidence and generates cited competitor, sentiment and whitespace reports with Groq, Tavily and Streamlit.</li>
+          <li><b>Document Parser:</b> a FastAPI and SQLAlchemy backend that parses the CT-200 manual PDF into a versioned document tree, tracks section changes between v1 and v2 and generates validated LLM test cases.</li>
+        </ul>
+        <span class="hint">Click to see photos and project details</span>
+      </article>
+      <article class="job reveal">
+        <h3>Web Development Intern <small>Wiztech Automation Solutions, Chennai</small></h3>
+        <p>Gained hands-on full stack experience building projects with HTML, CSS, JavaScript, React, Node.js and MongoDB.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <h2 class="reveal">Projects</h2>
+    <div class="grid projects">
+      <article class="card reveal"><h3>Folio</h3><p>Multi-format document Q&amp;A chatbot with RAG, OCR, authentication, quotas and PII masking.</p><div class="chips"><span>RAG</span><span>Pinecone</span><span>Groq</span></div></article>
+      <article class="card reveal"><h3>Market Research Agent</h3><p>Plans searches, reads live pages and writes cited competitor and sentiment reports.</p><div class="chips"><span>Agents</span><span>Tavily</span><span>Streamlit</span></div></article>
+      <article class="card reveal"><h3>AI News Curator</h3><p>Ranks and summarizes news, drafts LinkedIn posts with an LLM and emails them.</p><div class="chips"><span>LLM</span><span>Automation</span></div></article>
+      <article class="card reveal"><h3>Document Parser</h3><p>Versioned document tree from a PDF manual, with change tracking and validated LLM test cases.</p><div class="chips"><span>FastAPI</span><span>SQLAlchemy</span></div></article>
+      <article class="card reveal"><h3>Shi <small>Hack-for-Her</small></h3><p>Web app for women covering health tracking, safety support and career resources in one place.</p><div class="chips"><span>React</span><span>Firebase</span></div></article>
+      <article class="card reveal"><h3>FarmAlters <small>Smart India Hackathon 2024</small></h3><p>Platform connecting farmers with landlords who need agricultural land, creating extra income for farmers.</p><div class="chips"><span>Product design</span><span>Teamwork</span></div></article>
+      <article class="card reveal"><h3>TechLumos <small>Envision 2023</small></h3><p>Automated lighting that adjusts LED intensity to ambient brightness, with solar-panel rotation to save energy.</p><div class="chips"><span>IoT</span><span>Energy saving</span></div></article>
+    </div>
+    <p class="more reveal">More code on <a href="https://github.com/Iyrin-pd" target="_blank" rel="noopener">GitHub</a>.</p>
+  </div>
+</section>
+
+<section id="education">
+  <div class="wrap">
+    <h2 class="reveal">Education and learning</h2>
+    <div class="grid two">
+      <div class="card reveal">
+        <h3>B.E. Computer Science and Engineering</h3>
+        <p>Loyola-ICAM College of Engineering and Technology, Chennai<br>2023 to 2027 · CGPA 8.2</p>
+      </div>
+      <div class="card reveal">
+        <h3>Certifications and courses</h3>
+        <ul class="plain"><li>NPTEL: Cloud Computing</li><li>Data Science, Udemy (ongoing)</li><li>Full Stack Development, Udemy (ongoing)</li><li>German A1, Goethe-Institut certified</li></ul>
+      </div>
+      <div class="card reveal">
+        <h3>Beyond the classroom</h3>
+        <ul class="plain"><li>Content writer at FABLAB, LICET, Chennai</li><li>Hosted several technical and cultural events in college</li></ul>
+      </div>
+      <div class="card reveal">
+        <h3>Languages</h3>
+        <div class="chips"><span>Tamil</span><span>English</span><span>Hindi</span><span>German (A1)</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap contact">
+    <h2 class="reveal">Let’s build something</h2>
+    <p class="reveal">I’m open to entry-level AI/ML Engineer roles and internships. The quickest way to reach me is email.</p>
+    <a class="btn solid big reveal" href="mailto:Iyrinpriyadharshni.27csa@licet.ac.in">Iyrinpriyadharshni.27csa@licet.ac.in</a>
+    <div class="socials reveal">
+      <a href="tel:+917826843306">+91 78268 43306</a>
+      <a href="https://www.linkedin.com/in/iyrin-priyadharshni-5869b1290/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://github.com/Iyrin-pd" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<dialog id="codework" aria-labelledby="cw-title">
+  <div class="dlg">
+    <button class="close" data-close aria-label="Close">&times;</button>
+    <h2 id="cw-title">AI Intern at CodeWork.ai</h2>
+    <p class="sub"> I worked on machine learning, supervised learning (regression and classification), deep learning with CNNs, LLMs, MCP, RAG with Pinecone and multimodal AI, then used them to build the four projects below.</p>
+
+    <h3 class="blk">Life at CodeWork.ai</h3>
+    <div class="gallery">
+      <figure data-ph="Photo 1"><img src="c:\Users\Asus\Pictures\codework-1.jpeg" alt="Iyrin at CodeWork.ai" loading="lazy" onerror="this.remove()"><figcaption>At the CodeWork.ai office</figcaption></figure>
+      <figure data-ph="Photo 2"><img src="c:\Users\Asus\Pictures\codework-6.jpeg" alt="Iyrin at CodeWork.ai" loading="lazy" onerror="this.remove()"><figcaption>Offer Letter</figcaption></figure>
+      <figure data-ph="Photo 3"><img src="c:\Users\Asus\Pictures\codework-2.jpeg" alt="Iyrin at CodeWork.ai" loading="lazy" onerror="this.remove()"><figcaption>With the AI Team</figcaption></figure>
+      <figure data-ph="Photo 1"><img src="c:\Users\Asus\Pictures\codework-4.jpeg" alt="Iyrin at CodeWork.ai" loading="lazy" onerror="this.remove()"><figcaption>Working on Projects</figcaption></figure>
+      <figure data-ph="Photo 1"><img src="c:\Users\Asus\Pictures\codework-5.jpeg" alt="Iyrin at CodeWork.ai" loading="lazy" onerror="this.remove()"><figcaption>office</figcaption></figure>
+      <figure data-ph="Photo 1"><img src="c:\Users\Asus\Pictures\codework-3.jpeg" alt="Iyrin at CodeWork.ai" loading="lazy" onerror="this.remove()"><figcaption>Working Space</figcaption></figure>
+    </div>
+
+    <h3 class="blk">Projects I built</h3>
+
+    <details class="proj" open>
+      <summary>AI News Curator</summary>
+      <div class="body">
+        <p><b>What it is:</b> an end-to-end system that turns the day’s AI news into a ready-to-post LinkedIn draft and sends it to my inbox.</p>
+        <p><b>How it works:</b></p>
+        <ol><li>Fetches stories from news sources.</li><li>Ranks them so the most relevant ones come first.</li><li>Summarizes the top stories.</li><li>Uses an LLM to write LinkedIn-ready content.</li><li>Delivers the result by email.</li></ol>
+        <p class="chips"><span>Python</span><span>LLM</span><span>Automation</span></p>
+        <p class="note">Add: the hardest part and what you learned.</p>
+      </div>
+    </details>
+
+    <details class="proj">
+      <summary>Document Reader Agent (Folio)</summary>
+      <div class="body">
+        <p><b>What it is:</b> a deployed chatbot that answers questions from documents in many formats, including scanned ones.</p>
+        <p><b>How it works:</b> documents are read (using vision-based OCR when text isn’t selectable), stored for retrieval in Pinecone, and the Groq LLM answers using the retrieved passages (RAG), so answers come from the user’s own files.</p>
+        <p><b>Built for real use:</b></p>
+        <ul><li>User authentication</li><li>Per-user usage quotas</li><li>PII masking to protect personal data</li><li>Image content scanning</li></ul>
+        <p class="chips"><span>RAG</span><span>Pinecone</span><span>Groq</span><span>OCR</span></p>
+        <p class="note">https://document-reader-chatbot.onrender.com</p>
+      </div>
+    </details>
+
+    <details class="proj">
+      <summary>Market Research Agent</summary>
+      <div class="body">
+        <p><b>What it is:</b> an AI agent that researches a market on its own and writes a report with sources.</p>
+        <p><b>How it works:</b></p>
+        <ol><li>Plans which searches to run.</li><li>Reads live web pages using the Tavily API.</li><li>Extracts evidence from what it read.</li><li>Uses Groq LLMs to write cited reports on competitors, sentiment and whitespace (gaps in the market).</li></ol>
+        <p>The interface is built with Streamlit.</p>
+        <p class="chips"><span>Agentic AI</span><span>Groq</span><span>Tavily</span><span>Streamlit</span></p>
+        <p class="note">Add: an example topic you researched with it.</p>
+      </div>
+    </details>
+
+    <details class="proj">
+      <summary>Document Parser</summary>
+      <div class="body">
+        <p><b>What it is:</b> a backend that understands a long technical manual and keeps track of how it changes.</p>
+        <p><b>How it works:</b> it parses the CT-200 manual PDF into a versioned document tree, tracks which sections changed between v1 and v2, and generates LLM test cases that are validated before use.</p>
+        <p class="chips"><span>FastAPI</span><span>SQLAlchemy</span><span>LLM</span></p>
+        <p class="note">Add: why version tracking mattered and what you learned.</p>
+      </div>
+    </details>
+  </div>
+</dialog>
+
+<footer><div class="wrap">© <span id="year"></span> Iyrin Priyadharshni</div></footer>
+<script src="script.js"></script>
+</body>
+</html>
